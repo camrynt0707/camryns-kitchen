@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/cooking.png">
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/dishes.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols+2&display=swap" rel="stylesheet">
+    <title>Camryn's Kitchen</title>
+</head>
+<body>
+    <header>
+        <nav class="nav-bar">
+            <div class="skip">
+                <a href="#main">Skip to Main Content</a> 
+            </div>
+
+            <div class="nav-container">
+                <a class="site-name" href="index.html">Camryn’s Kitchen</a>
+
+                <button class="menu-bars" type="button" aria-label="Open navigation menu">
+                    <span class="bar1"></span>
+                    <span class="bar2"></span>
+                    <span class="bar3"></span>
+                </button>
+
+                <ul class="nav-list" id="nav-links">
+                    <li class="nav-item">
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="dishes.html" class="current-page">Dishes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="advice.html">Advice</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="recs.html">Feedback/Recommendations</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="dishes-page">
+        <h1>My Cooking Timeline</h1>
+        <p class="intro">
+            Follow my journey one dish at a time
+        </p>
+
+        <div class="dish-controls">
+            <div class="control">
+                <label for="filter-year">Year</label>
+                <select id="filter-year">
+                    <option value="all">All years</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                    <option value="2025">2025</option>
+                    <option value="2026">2026</option>
+                </select>
+            </div>
+
+            <div class="control">
+                <label for="sort-dishes">Sort</label>
+                <select id="sort-dishes">
+                    <option value="" disabled selected>Sort by</option>
+                    <option value="date-asc">Oldest First</option>
+                    <option value="date-desc">Newest First</option>
+                    <option value="rating-desc">Highest Rated</option>
+                    <option value="rating-asc">Lowest Rated</option>
+                    <option value="difficulty-asc">Easiest First</option>
+                    <option value="difficulty-desc">Hardest First</option>
+                    <option value="affordability-desc">Most affordable</option>
+                    <option value="affordability-asc">Least affordable</option>
+                </select>
+            </div>
+        </div>
+
+        <ol class="cooking-timeline">
+            <li class="timeline-entry"
+                data-rating="2"
+                data-difficulty="2"
+                data-affordability="3.5"
+                data-year="2023"
+                data-month="4"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">April 2023</p>
+
+                <article class="dish-card">
+                    <img src="images/chicken-rice.jpg" alt="Chicken coated in a Korean BBQ sauce over white rice">
+                    <div class="dish-content">
+                        <h2 id="dish-chicken-rice">Korean BBQ Chicken Over White Rice</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3.5"
+                data-difficulty="0.5"
+                data-affordability="4.5"
+                data-year="2023"
+                data-month="7"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">July 2023</p>
+
+                <article class="dish-card">
+                    <img src="images/sausage-onion.jpeg" alt="Sausage and Onions in a pot">
+                    <div class="dish-content">
+                        <h2 id="dish-sausage-onion">Sausage and Onions</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">⯪☆☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★★⯪</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                This was one of the first meals I learned to make since it was so easy and my mom would cook it all 
+                                the time. It is quite literally two ingredients.
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3.5"
+                data-difficulty="3.5"
+                data-affordability="3"
+                data-year="2023"
+                data-month="10"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">October 2023</p>
+
+                <article class="dish-card">
+                    <img src="images/teriyaki-quesadilla.jpeg" alt="Teriyaki chicken quesadilla on a small plate">
+                    <div class="dish-content">
+                        <h2 id="dish-teriyaki-quesadilla">Teriyaki Chicken Quesadilla</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3"
+                data-difficulty="2"
+                data-affordability="3.5"
+                data-year="2024"
+                data-month="1"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">January 2024</p>
+
+                <article class="dish-card">
+                    <img src="images/chicken-bacon-ranch.jpeg" alt="Chicken bacon ranch pasta in a bowl">
+                    <div class="dish-content">
+                        <h2 id="dish-chicken-bacon-ranch">Chicken Bacon Ranch Pasta</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="2.5"
+                data-difficulty="4"
+                data-affordability="2"
+                data-year="2024"
+                data-month="2"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">February 2024</p>
+
+                <article class="dish-card">
+                    <img src="images/orange-chicken.jpeg" alt="Orange chicken and crab rangoons">
+                    <div class="dish-content">
+                        <h2 id="dish-orange-chicken">Orange Chicken and Crab Rangoons</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★⯪☆☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                The ratio of the crab rangoon filling as well as the orange 
+                                chicken sauce were a bit off and it was a very time consuming recipe.
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3"
+                data-difficulty="3.5"
+                data-affordability="3"
+                data-year="2024"
+                data-month="3"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">March 2024</p>
+
+                <article class="dish-card">
+                    <img src="images/fish-tacos.jpeg" alt="Two plates of three fish tacos">
+                    <div class="dish-content">
+                        <h2 id="dish-fish-tacos">Fish Tacos</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                This was my first attempt making fish so I didn't nail the seasoning. You can also see my 
+                                amateur knife skills based on the cut of the slaw ingredients
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="1.5"
+                data-affordability="4"
+                data-year="2024"
+                data-month="6"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">June 2024</p>
+
+                <article class="dish-card">
+                    <img src="images/fajitas.jpeg" alt="Chicken fajitas">
+                    <div class="dish-content">
+                        <h2 id="dish-faijitas">Chicken Fajitas</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★⯪☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                This was my first attempt making fish so I didn't nail the seasoning. You can also see my 
+                                amateur knife skills based on the cut of the slaw ingredients
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="2"
+                data-affordability="4"
+                data-year="2024"
+                data-month="8"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">August 2024</p>
+
+                <article class="dish-card">
+                    <img src="images/potato-soup.jpeg" alt="Potato Soup">
+                    <div class="dish-content">
+                        <h2 id="dish-potato-soup">Potato Soup</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="3"
+                data-affordability="3"
+                data-year="2024"
+                data-month="10"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">October 2024</p>
+
+                <article class="dish-card">
+                    <img src="images/tortilla-soup.jpeg" alt="Chicken Tortilla Soup">
+                    <div class="dish-content">
+                        <h2 id="dish-tortilla-soup">Chicken Tortilla Soup</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="3.5"
+                data-affordability="3"
+                data-year="2024"
+                data-month="12"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">December 2024</p>
+
+                <article class="dish-card">
+                    <img src="images/fish-tacos-2.jpeg" alt="Two fish tacos with a side of sweet potato fries">
+                    <div class="dish-content">
+                        <h2 id="dish-fish-tacos-2">Fish Tacos and Sweet Potato Fries</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                This was my second attempt at making fish and my first time making fries in the oven. 
+                                It was a much bigger success this time around as I seasoned the fish much better!
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3.5"
+                data-difficulty="3"
+                data-affordability="3"
+                data-year="2025"
+                data-month="1"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">January 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/marryme-soup.jpeg" alt="Marry Me Chicken Soup">
+                    <div class="dish-content">
+                        <h2 id="dish-marryme-soup">Marry Me Chicken Soup</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                This one is more of a preference with its ranking as I am not the biggest tomato fan but thought
+                                I would try to branch out. If tomatoes are your thing though, this dish would be a hit!
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="1.5"
+                data-difficulty="2"
+                data-affordability="3"
+                data-year="2025"
+                data-month="2"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">February 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/general-tsos.jpeg" alt="General Tsos Chicken">
+                    <div class="dish-content">
+                        <h2 id="dish-general-tsos">General Tsos Chicken</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★⯪☆☆☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                This was my first time trying to make a sauce from scratch and it did NOT go well. But, 
+                                it taught me something and pushed me to keep trying for success in the future!
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4.5"
+                data-difficulty="2"
+                data-affordability="4"
+                data-year="2025"
+                data-month="2.5"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">February 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/corn-quesadilla.jpeg" alt="Roasted Corn Quesadillas">
+                    <div class="dish-content">
+                        <h2 id="dish-corn-quesadilla">Roasted Corn Quesadillas</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★⯪</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                This was one of the first staples I discovered where it was easy to make, cheap, and delicious. 
+                                I've made this at least two dozen times since!
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://www.budgetbytes.com/roasted-corn-quesadillas/#wprm-recipe-container-30665">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="3"
+                data-affordability="3"
+                data-year="2025"
+                data-month="3"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">March 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/loaded-potato-soup.jpeg" alt="Loaded Potato Soup">
+                    <div class="dish-content">
+                        <h2 id="dish-loaded-potato-soup">Loaded Potato Soup</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★⯪</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3.5"
+                data-difficulty="2"
+                data-affordability="3.5"
+                data-year="2025"
+                data-month="4"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">April 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/butter-chicken.jpeg" alt="Butter Chicken with Naan Bread">
+                    <div class="dish-content">
+                        <h2 id="dish-butter-chicken">Butter Chicken with Naan Bread</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                This dish was rather easy because I used the Aldi brand jar sauce that I will link below
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://www.aldi.us/store/aldi/products/20224773-cook-house-mild-butter-chicken-a-creamy-tomato-to-simmer-sauce-with-almonds-smoked-paprika-15-oz?srsltid=AY6E960yq_b6YxpY2KJpILxs5C9-BEYgBLeLmFkUmFpqg7VHB2loQOe2">Find the Butter Chicken sauce here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3"
+                data-difficulty="2"
+                data-affordability="4"
+                data-year="2025"
+                data-month="5"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">May 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/pesto.jpeg" alt="Creamy Pesto Chicken Pasta">
+                    <div class="dish-content">
+                        <h2 id="dish-pesto">Creamy Pesto Chicken Pasta</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                I forgot to buy spinach for this recipe so ignore that my version looks slightly different than the recipe.
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://www.budgetbytes.com/one-pot-creamy-pesto-chicken-pasta/">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="4"
+                data-affordability="2.5"
+                data-year="2025"
+                data-month="5.5"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">May 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/hothoney-sliders.jpeg" alt="Hot Honey Chicken Sliders">
+                    <div class="dish-content">
+                        <h2 id="dish-hothoney-sliders">Hot Honey Chicken Sliders</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                The frying part of this took more time and the oil was an additional cost.
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3"
+                data-difficulty="1.5"
+                data-affordability="3.5"
+                data-year="2025"
+                data-month="6"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">June 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/meat-sauce.jpeg" alt="Classic Red Meat Sauce Pasta">
+                    <div class="dish-content">
+                        <h2 id="dish-meat-sauce">Classic Red Meat Sauce Pasta</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★⯪☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="3"
+                data-affordability="3.5"
+                data-year="2025"
+                data-month="7"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">July 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/taco-soup.jpeg" alt="Taco Soup">
+                    <div class="dish-content">
+                        <h2 id="dish-taco-soup">Taco Soup</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://tastesbetterfromscratch.com/taco-soup/">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="2"
+                data-affordability="3.5"
+                data-year="2025"
+                data-month="9"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">September 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/chicken-chili.jpeg" alt="Chicken Chili">
+                    <div class="dish-content">
+                        <h2 id="dish-chicken-chili">Chicken Chili</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://healthyfitnessmeals.com/easy-chicken-chili/">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3.5"
+                data-difficulty="4"
+                data-affordability="3"
+                data-year="2025"
+                data-month="10"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">October 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/omelet.jpeg" alt="Bacon, Onion, and Cheese Omelet">
+                    <div class="dish-content">
+                        <h2 id="dish-omelet">Bacon, Onion, and Cheese Omelet</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                This one took a few tries to get right and not pictured is the roughly 10 versions before this that
+                                were unsuccessful.
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="5"
+                data-difficulty="3.5"
+                data-affordability="1.5"
+                data-year="2025"
+                data-month="10.5"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">October 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/steak-potatoes.jpeg" alt="Grilled Steak and Mashed Potatoes">
+                    <div class="dish-content">
+                        <h2 id="steak-potatoes">Grilled Steak and Mashed Potatoes</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★★</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★⯪☆☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                My friend technically made the steak and I made the mashed potatoes, but I learned how to cook
+                                a steak from them.
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="1"
+                data-affordability="1"
+                data-year="2025"
+                data-month="11"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">November 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/charcuterie.jpeg" alt="Charcuterie Board">
+                    <div class="dish-content">
+                        <h2 id="dish-charcuterie">Charcuterie Board</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★☆☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★☆☆☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="3"
+                data-affordability="3"
+                data-year="2025"
+                data-month="11.5"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">November 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/gnocchi.jpeg" alt="Chicken and Gnocchi Soup">
+                    <div class="dish-content">
+                        <h2 id="dish-gnocchi">Chicken and Gnocchi Soup</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://www.tiktok.com/t/ZTP3QsFvE/">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="5"
+                data-difficulty="4"
+                data-affordability="3"
+                data-year="2025"
+                data-month="12"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">December 2025</p>
+
+                <article class="dish-card">
+                    <img src="images/shawarma.jpeg" alt="Chicken Shawarma Wrap">
+                    <div class="dish-content">
+                        <h2 id="dish-shawarma">Chicken Shawarma Wrap</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★★</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="3.5"
+                data-difficulty="3"
+                data-affordability="3"
+                data-year="2026"
+                data-month="1"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">January 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/hibachi.jpeg" alt="Hibachi style teriyaki chicken and noodles">
+                    <div class="dish-content">
+                        <h2 id="dish-hibachi">Hibachi Style Teriyaki Chicken and Noodles</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="5"
+                data-difficulty="2"
+                data-affordability="4"
+                data-year="2026"
+                data-month="2"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">February 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/cajun-pasta.jpeg" alt="Creamy Cajun Chicken Pasta">
+                    <div class="dish-content">
+                        <h2 id="dish-cajun-pasta">Creamy Cajun Chicken Pasta</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★★</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://www.budgetbytes.com/one-pot-creamy-cajun-chicken-pasta/">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4.5"
+                data-difficulty="2"
+                data-affordability="4"
+                data-year="2026"
+                data-month="2.5"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">February 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/chili-noodles.jpeg" alt="Pork Chili Noodles">
+                    <div class="dish-content">
+                        <h2 id="dish-chili-noodles">Pork Chili Noodles</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★⯪</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://www.tiktok.com/t/ZTP3QxgBS/">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4.5"
+                data-difficulty="2.5"
+                data-affordability="3.5"
+                data-year="2026"
+                data-month="3"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">March 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/breakfast-burrito.jpeg" alt="Breakfast Burrito">
+                    <div class="dish-content">
+                        <h2 id="dish-breakfast-burrito">Breakfast Burrito</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★⯪</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★⯪☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4.5"
+                data-difficulty="3"
+                data-affordability="3"
+                data-year="2026"
+                data-month="4"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">April 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/corn-tacos.jpeg" alt="Street Corn Tacos">
+                    <div class="dish-content">
+                        <h2 id="dish-corn-tacos">Street Corn Tacos</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★⯪</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="5"
+                data-difficulty="2"
+                data-affordability="3"
+                data-year="2026"
+                data-month="5"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">May 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/salmon.jpeg" alt="Salmon Bowl">
+                    <div class="dish-content">
+                        <h2 id="dish-salmon">Salmon Bowl</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★★</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://www.tiktok.com/t/ZPNH2HSHg/">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="2.5"
+                data-affordability="3.5"
+                data-year="2026"
+                data-month="7"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">July 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/hothoney-corn.jpeg" alt="Street Corn Beef and Sweet Potato Bowl with a Hot Honey Drizzle">
+                    <div class="dish-content">
+                        <h2 id="dish-hothoney-corn">Street Corn Beef and Sweet Potato Bowl with a Hot Honey Drizzle</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★⯪☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4.5"
+                data-difficulty="3.5"
+                data-affordability="3"
+                data-year="2026"
+                data-month="8"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">August 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/white-chili.jpeg" alt="White Chicken Chili">
+                    <div class="dish-content">
+                        <h2 id="dish-white-chili">White Chicken Chili</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★⯪</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★⯪☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://tastesbetterfromscratch.com/creamy-white-chicken-chili/#wprm-recipe-container-25493">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4"
+                data-difficulty="3"
+                data-affordability="2"
+                data-year="2026"
+                data-month="9"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">September 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/sirloin.jpeg" alt="Sirloin and Baked Sweet Potato">
+                    <div class="dish-content">
+                        <h2 id="dish-sirloin">Sirloin and Baked Sweet Potato</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★☆</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★☆☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-link"><a href="https://natashaskitchen.com/shrimp-tacos/#recipe">Get the recipe here!</a></p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="5"
+                data-difficulty="3"
+                data-affordability="1.5"
+                data-year="2026"
+                data-month="11"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">November 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/shrimp-tacos.jpeg" alt="Shrimp Tacos">
+                    <div class="dish-content">
+                        <h2 id="dish-shrimp-tacos">Shrimp Tacos</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★★</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★⯪☆☆☆</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+            <li class="timeline-entry"
+                data-rating="4.5"
+                data-difficulty="3"
+                data-affordability="4.5"
+                data-year="2026"
+                data-month="11.5"
+            >
+                <span class="timeline-dot"></span>
+                <p class="dish-date">November 2026</p>
+
+                <article class="dish-card">
+                    <img src="images/casserole.jpeg" alt="Sweet Potato Casserole">
+                    <div class="dish-content">
+                        <h2 id="dish-casserole">Sweet Potato Casserole</h2>
+                        <ul class="dish-details">
+                            <li><strong>Rating </strong>
+                                <span class="stars">★★★★⯪</span>
+                            </li>
+                            <li><strong>Difficulty </strong>
+                                <span class="stars">★★★☆☆</span>
+                            </li>
+                            <li><strong>Affordability </strong>
+                                <span class="stars">★★★★⯪</span>
+                            </li>
+                            <li><strong>Notes: </strong>
+                                
+                            </li>
+                        </ul>
+
+                        <p class="recipe-note">No recipe link available</p>
+                    </div>
+                </article>
+            </li>
+
+        </ol>
+    </main>
+
+    <footer class="footer">
+        <ul class="footer-links">
+            <li><a href="https://www.instagram.com/camrynt0707/">
+                <img src="images/instagram.svg" alt="Instagram logo">
+            </a></li>
+            <li><a href="mailto:camrynt@umich.edu">
+                <img src="images/envelope.svg" alt="Email icon">
+            </a></li>
+        </ul>
+
+        <h2>By Camryn Toth</h2>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/cooking.png">
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/index.js" defer></script>
+    <title>Camryn's Kitchen</title>
+</head>
+<body>
+    <header>
+        <nav class="nav-bar">
+            <div class="skip">
+                <a href="#main">Skip to Main Content</a> 
+            </div>
+
+            <div class="nav-container">
+                <a class="site-name" href="index.html">Camryn’s Kitchen</a>
+
+                <!-- Aria added here to resolve WAVE issue of empty button -->
+                <button class="menu-bars" type="button" aria-label="Open navigation menu">
+                    <span class="bar1"></span>
+                    <span class="bar2"></span>
+                    <span class="bar3"></span>
+                </button>
+
+                <ul class="nav-list" id="nav-links">
+                    <li class="nav-item">
+                        <a href="index.html" class="current-page">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="dishes.html">Dishes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="advice.html">Advice</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="recs.html">Feedback/Recommendations</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="home-page">
+        <h1>My Cooking Journey</h1>
+
+        <img class="home-photo" src="images/home-cooking.jpg" alt="Illustration of a woman cooking a stew">
+        
+        <section class="home-intro" aria-labelledby="intro-title">
+            <h2 id="intro-title">My journey building confidence in the kitchen</h2>
+
+            <p>
+                I began developing my cooking skills during my sophomore year of undergrad in 2023 when I no longer
+                had a dining plan to rely on. Since then, I have learned a great deal and prepared many dishes that I am proud of.
+                This project is a way to show off my progress!
+            </p>
+
+            <p>
+                Explore the dishes I’ve made, find recipe recommendations, and discover practical tips for getting comfortable in the kitchen. 
+                Whether you’re cooking for the first time or looking for affordable meal ideas, I hope my experience helps you build 
+                confidence and try something new.
+            </p>
+
+            <p>
+                You don't need a big budget or years of experience to get started, just a willingness to learn one meal at a time!
+            </p>
+
+            <div class="home-actions">
+                <a href="dishes.html">Explore my dishes</a>
+                <a href="advice.html">Hear my advice</a>
+                <a href="recs.html">Give feedback or recommendations</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <ul class="footer-links">
+            <li><a href="https://www.instagram.com/camrynt0707/">
+                <img src="images/instagram.svg" alt="Instagram logo">
+            </a></li>
+            <li><a href="mailto:camrynt@umich.edu">
+                <img src="images/envelope.svg" alt="Email icon">
+            </a></li>
+        </ul>
+
+        <h2>By Camryn Toth</h2>
+    </footer>
+</body>
+</html>

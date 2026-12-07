@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/cooking.png">
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/recs.js" defer></script>
+    <title>Camryn's Kitchen</title>
+</head>
+<body>
+    <header>
+        <nav class="nav-bar">
+            <div class="skip">
+                <a href="#main">Skip to Main Content</a> 
+            </div>
+
+            <div class="nav-container">
+                <a class="site-name" href="index.html">Camryn’s Kitchen</a>
+
+                <button class="menu-bars" type="button" aria-label="Open navigation menu">
+                    <span class="bar1"></span>
+                    <span class="bar2"></span>
+                    <span class="bar3"></span>
+                </button>
+
+                <ul class="nav-list" id="nav-links">
+                    <li class="nav-item">
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="dishes.html">Dishes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="advice.html">Advice</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="recs.html" class="current-page">Feedback/Recommendations</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="recs-page">
+        <h1>Recommendations?</h1>
+        <p class="intro">
+            Let me know if you have suggestions for recipes I should try in the future, advice for me, or any feedback on any part of the website!
+        </p>
+
+        <form action="https://formspree.io/f/mbgyrejd" class="feedback-form" method="post">
+            <div class="form-group">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-group">
+                <label for="recommendations">Any recipe recommendations?</label>
+                <textarea id="recommendations" name="recommendations" rows="6"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="feedback">Any feedback or advice?</label>
+                <textarea id="feedback" name="feedback" rows="6"></textarea>
+            </div>
+
+            <button type="submit">Submit feedback</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <ul class="footer-links">
+            <li><a href="https://www.instagram.com/camrynt0707/">
+                <img src="images/instagram.svg" alt="Instagram logo">
+            </a></li>
+            <li><a href="mailto:camrynt@umich.edu">
+                <img src="images/envelope.svg" alt="Email icon">
+            </a></li>
+        </ul>
+
+        <h2>By Camryn Toth</h2>
+    </footer>
+</body>
+</html>
