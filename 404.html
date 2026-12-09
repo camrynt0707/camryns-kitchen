@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/404.js" defer></script>
-    <title>Camryn's Kitchen</title>
+    <title>Page Not Found | Camryn’s Kitchen</title>
 </head>
 <body>
     <header>
@@ -19,6 +19,7 @@
             <div class="nav-container">
                 <a class="site-name" href="index.html">Camryn’s Kitchen</a>
 
+                <!-- Aria added here to resolve WAVE issue of empty button -->
                 <button class="menu-bars" type="button" aria-label="Open navigation menu">
                     <span class="bar1"></span>
                     <span class="bar2"></span>
@@ -43,7 +44,21 @@
         </nav>
     </header>
 
-    <main id="404-page">
+    <main id="main" class="page-404">
+        <section>
+            <p class="title-404">404</p>
+            <h1>This page isn’t on the menu.</h1>
+
+            <p class="message-404">
+                We couldn’t find the page you’re looking for.
+                Head back home or explore something from my kitchen.
+            </p>
+
+            <div class="actions-404">
+                <a class="home-link-404" href="index.html">Back to home</a>
+                <a href="dishes.html">Explore my dishes</a>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
