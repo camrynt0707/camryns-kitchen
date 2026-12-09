@@ -185,6 +185,35 @@ h1 {
     text-align: center;
 }
 
+
+/* --------------- 404 Page --------------- */
+.page-404 {
+    margin: 0 auto;
+    padding: 120px 1.25rem 3rem;
+}
+
+.page-404 > section {
+    padding: 1.5rem;
+    background-color: #FFFFFF;
+    border: 1px solid #DAA89B;
+    border-top: 4px solid #750D37;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.title-404 {
+    margin: 0.5rem;
+    color: #750D37;
+    font-size: 5rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.message-404 {
+    padding-bottom: 1rem;
+}
+
+
 /* --------------- Homepage --------------- */
 .home-photo {
     width: 100%;
@@ -212,14 +241,16 @@ h1 {
     margin: 0 0 1rem;
 }
 
-.home-actions {
+.home-actions,
+.actions-404 {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
     margin-top: 1.5rem;
 }
 
-.home-actions a {
+.home-actions a,
+.actions-404 a {
     display: block;
     padding: 1rem;
     border-radius: 8px;
@@ -231,7 +262,9 @@ h1 {
 }
 
 .home-actions a:hover,
-.home-actions a:focus-visible {
+.home-actions a:focus-visible,
+.actions-404 a:hover,
+.actions-404 a:focus-visible {
     background-color: #23001E;
     color: #FFFFFF;
 }
@@ -430,6 +463,10 @@ h1 {
     margin: 0 0 1rem;
     font-size: 1.4rem;
     letter-spacing: -0.02em;
+}
+
+.advice-card span {
+    text-align: left;
 }
 
 .advice-card h3 {
@@ -773,13 +810,22 @@ h1 {
         font-size: 1.75rem;
     }
 
-    .home-actions {
+    .home-actions,
+    .actions-404 {
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
         gap: 1rem;
     }
 
-    .home-actions a {
+    .home-actions {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .actions-404 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-actions a,
+    .actions-404 a {
         display: flex;
         align-items: center;
         justify-content: center;
