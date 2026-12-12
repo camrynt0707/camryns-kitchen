@@ -157,7 +157,6 @@ main a:focus-visible {
     transform: translateY(-10px) rotate(-45deg);
 }
 
-/* Consider just using focus instead of focus-visible */
 .menu-bars:focus-visible,
 .nav-list a:focus-visible {
     outline: 2px solid #FFFFFF;
@@ -834,7 +833,6 @@ h1 {
 
 
     /* Dishes page */
-    /* --------------- Dishes Page: Horizontal Split Cards --------------- */
     .dishes-page {
         max-width: 960px;
         margin: 0 auto;
@@ -867,7 +865,6 @@ h1 {
         padding: 1.5rem 1.75rem;
     }
 
-    /* Remove bottom border on the last detail row so it sits cleanly above the recipe note */
     .dish-details li:last-child {
         border-bottom: none;
     }
@@ -959,3 +956,13 @@ h1 {
     }
 }
 
+
+/* prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .bar1,
+    .bar2,
+    .bar3,
+    .advice-body {
+        transition: none;
+    }
+}
